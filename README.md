@@ -37,7 +37,7 @@ A travers elle, les créateurs on réussi a rendre la frappe mécanique suffisam
 
 À voir -> modèle de machine, capteurs utilisés, branchement à l'Arduino, protocole d'envoi vers le serveur.
 
-[Premier croquis](img/1.jpg)
+![Premier croquis](img/1.jpg)
 
 
 ### 24/11 : mise en forme des données récupérées
@@ -64,21 +64,21 @@ A travers elle, les créateurs on réussi a rendre la frappe mécanique suffisam
 ###### Quelques références
 
 [Albertine Meunier]([Textes critiques My Google Search History](https://albertinemeunier.net/textes-critiques-my-google-search-history-par-claude-ai)) 
-[Albertine Meunier](img/2.jpg)
+![Albertine Meunier](img/2.jpg)
 [Vegard Gamnes et Gaute Gamnes](https://makezine.com/projects/hack-a-typewriter-to-tweet-what-you-type/) 
-[Vegard Gamnes et Gaute Gamnes](img/3.jpg)
+![Vegard Gamnes et Gaute Gamnes](img/3.jpg)
 
 georges orwell
-[georges orwell](img/4.jpg)
+![georges orwell](img/4.jpg)
 
 [Clickclickclick.click]([Click](https://clickclickclick.click/#7388e2856c3823df2bb5eae4b68d32cd)) 
-[Clickclickclick.click](img/5.png)
+![Clickclickclick.click](img/5.png)
 
 
 
 ### 25/11 : Machine à écrire/Site web
 
-[Olympia](img/6.jpg)
+![Olympia](img/6.jpg)
 
 Modèle : Olympia SM9
 Année : 1960-70
@@ -99,7 +99,7 @@ Premiere version du site web fait sur indesign. On a imaginé une disposition av
 
 
 
-[Maquette](img/7.jpg)
+![Maquette](img/7.jpg)
 
 (index maquette)
 
@@ -107,9 +107,9 @@ On a fait un premier test de la page web, avec une transition simple qui fait di
 
 
 
-[Maquette vidéo](img/maquette.mp4)
+![Maquette vidéo](img/maquette.mp4)
 
-[Maquette vidéo 2](img/maquette_V2.mp4)
+![Maquette vidéo 2](img/maquette_V2.mp4)
 
 (à ajouter)
 
@@ -123,14 +123,14 @@ J'ai cherché des références visuelles sur Pinterest qui allai pouvoir guidé 
 
 -> Les référence qui m'ont inspirés :
 
-[reference](img/8.jpg)
+![reference](img/8.jpg)
 
 En m'inspirant de ces références, j'ai travaillé cette version sur Procreate qui se raproche de ce que je souhaite
 
 
 -> résultat : 
 
-[Résultat dessin](img/9.jpg)
+![Résultat dessin](img/9.jpg)
 
 Après la validation commune de l'oeil, je me suis lancé sur Procreate Dream pour en réaliser son animation. On veux que l'oeil parcours le texte du regard avec un fond texturé pour accentuer l'ambiance peusante.
 
@@ -138,15 +138,15 @@ J'ai réaliser différentes versions du fond :
 
 version 1
 
-[V1](img/10.jpg)
+![V1](img/10.jpg)
 
 version 2
 
-[V2](img/11.jpg)
+![V2](img/11.jpg)
 
 version 3 
 
-[V3](img/12.jpg)
+![V3](img/12.jpg)
 
 
 
@@ -157,13 +157,13 @@ J'ai commencé la prise en main du logiciel procrate dream (logiciel d'animation
 
 -> Suivi de progression, pour garde en mémoire les fonctionnalités qui me seront utile 
 
-[Tuto](img/13.jpg)
+![Tuto](img/13.jpg)
 
 Rendu (gif) de la prise en main. 
 
 On hésite encore à faire 3 parcours différents du regard de l'oeil, à voir avec le temps qu'il nous reste. 
 
-[Gif test](img/14.GIF)
+![Gif test](img/14.GIF)
 
 
 
@@ -175,11 +175,11 @@ Keypoint de l'animation :
 
 
 
-[Keypont](img/15.jpg)
+![Keypoint](img/15.jpg)
 
 
 
-[Animaton oeil](img/.gif)
+![Animaton oeil](img/.gif)
 
 Résultat de ma journée de travail
 
