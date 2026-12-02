@@ -78,7 +78,7 @@ georges orwell
 
 ### 25/11 : Machine à écrire/Site web
 
-![Olympia](img/6.jpg)
+![Olympia](img/6.jpeg)
 
 Modèle : Olympia SM9
 Année : 1960-70
@@ -107,9 +107,9 @@ On a fait un premier test de la page web, avec une transition simple qui fait di
 
 
 
-![Maquette vidéo](img/maquette.mp4)
+[Maquette vidéo](img/maquette.mp4)
 
-![Maquette vidéo 2](img/maquette_V2.mp4)
+[Maquette vidéo 2](img/maquette_V2.mp4)
 
 (à ajouter)
 
@@ -182,6 +182,37 @@ Keypoint de l'animation :
 ![Animaton oeil](img/.gif)
 
 Résultat de ma journée de travail
+
+### 1/12 : Expérimentation circuit
+
+listing d'emprunt de matérielle
+
+1. chiffonette
+  
+2. produit lavant dégraissant
+  
+3. plusieurs leds
+  
+4. cable jumper
+  
+5. carte arduino
+  
+6. résistances
+  
+7. breadboard
+
+![Matérielle](img/16.jpg)
+
+on a commencé par faire des circuit très simple pour apprendre à bidouiller
+
+premier circuit test était allumer une led de manière constante
+
+![Matérielle](img/17.jpeg)
+
+deuxième créer un circuit ouvert ferme 
+
+![Matérielle](img/18.jpeg)
+
 
 Pour demain : 
 
