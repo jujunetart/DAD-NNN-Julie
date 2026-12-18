@@ -179,7 +179,7 @@ Keypoint de l'animation :
 
 
 
-![Animaton oeil](img/.gif)
+![Animaton oeil](img/16.gif)
 
 Résultat de ma journée de travail
 
