@@ -207,11 +207,11 @@ on a commencé par faire des circuit très simple pour apprendre à bidouiller
 
 premier circuit test était allumer une led de manière constante
 
-![Matérielle](img/17.jpeg)
+![circuit1](img/17.jpeg)
 
 deuxième créer un circuit ouvert ferme 
 
-![Matérielle](img/18.jpeg)
+![circuit2](img/18.jpeg)
 
 
 Après ça, je n'ai pas pu continuer mes tests sur des circuits à cause de mon rendez-vous tutorat, mais ces premiers tests ont pu me montrer les bases des connectique qu'on pourra ensuite réadapter en utilisant un Arduino, notamment pour le circuit ouvert/fermé, car ce principe sera repris avec le marteau de la machine à écrire qui, quand il s'abaissera, fermera le circuit et enverra un signal à l'Arduino. C'est comme ça que nous pensons notre circuit.
@@ -227,8 +227,8 @@ J'ai fait quelques schémas des circuits pour me réapproprier leur fonctionneme
 ![Schema](img/19.jpg)
 
 Nous avons aussi repris le deuxième circuit pour le tester directement sur la machine à écrire.
-![CircuitMachine à écrire](img/20.jpeg)
-![Circuit Machine à écrire 2](img/21.jpeg)
+![CircuitMachine à écrire](img/20.jpg)
+![Circuit Machine à écrire 2](img/21.jpg)
 (vidéo)
 
 Après ça, on est allés voir Stéphane, le chef de l'atelier de prototypage, qui nous a conseillés pour l'impression 3D. C'était la première fois qu'on faisait de l'impression 3D. Il nous a expliqué plusieurs choses
@@ -249,8 +249,8 @@ Après ça, on est allés voir Stéphane, le chef de l'atelier de prototypage, q
   
 - Il est possible de mettre l'impression en pause pour insérer notre aimant et le coincer à l'intérieur de la pièce
 
-![Schema Stéphane](img/22.jpeg)
-![Schema Stéphane 2](img/23.jpeg)
+![Schema Stéphane](img/22.jpg)
+![Schema Stéphane 2](img/23.jpg)
 
 ### 7/12 : Modélisation/Circuit final
 
@@ -310,7 +310,7 @@ Ensuite, on est passés à la soudure. Dabord, je me suis chargée de couper les
 
 ### 11/12 : Installation
 
-![Croquis installation](img/44.jpg)
+![Croquis installation](img/44.JPG)
 ![Installation](img/45.jpeg)
 ![Installation](img/46.jpeg)
 ![Installation](img/47.jpeg)
