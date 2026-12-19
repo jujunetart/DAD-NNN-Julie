@@ -260,7 +260,7 @@ Sonia a commencé la modélisation sur Blender de la pièce qui sera placée sou
 
 J'ai dû vérifier que les résistances que j'avais étaient bien des 120 Ω. Pour ça j'ai utilisé un site internet qui calcule la valeur en Ω en fonction des couleurs présentes sur la résistance. Pour être sûr du résultat, parce qu'il est parfois compliqué de différencier certaines couleurs, j'ai également utilisé un multimètre
 
-![Résistance calculateur](img/25.jpg)
+![Résistance calculateur](img/25.png)
 ![Multimètre 1](img/26.jpeg)
 On peut voir qu'elle ne fait pas 120 mais environ 100 Ω
 ![Multimètre 2](img/27.jpeg)
@@ -271,7 +271,7 @@ Ici, avec Sonia, nous avons réfléchi à une déclinaison de la pièce 3D pour 
 
 en fin de journée Robin nous a aidé pour les connectique :
 ![Circuit Robin](img/30.jpeg)
-![Code Claude](img/31.jpg)
+![Code Claude](img/31.png)
 (code généré par Claude)
 
 ### 8/12 : (Erreur) Impression
@@ -283,10 +283,10 @@ Par la suite on a aussi décidé de faire des encoches pour faciliter la mise en
 Robin nous a conseillé de modéliser les encoches à partir d'une photo prise de face, avec une règle pour nous donner l'échelle.
 
 Cela paraissait être une très bonne idée pour nous faire gagner du temps, mais cela a finalement causé plus de problèmes. Nous avons calé le modèle par rapport à la photo, mais lors de l'impression, nous nous sommes rendu compte qu'aucune mesure n'était bonne. Nous avons perdu beaucoup de temps à attendre que l'impression se termine pour nous en rendre compte, puis à repartir sur une ancienne sauvegarde où les mesures étaient encore bonnes afin de refaire les encoches, etc.
-![Blender](img/32.jpg)
-![Blender](img/33.jpg)
-![Blender](img/34.jpg)
-![Blender](img/35.jpg)
+![Blender](img/32.png)
+![Blender](img/33.png)
+![Blender](img/34.png)
+![Blender](img/35.png)
 ![Impression raté](img/36.jpeg)
 (problème de model 3D face à l'interieur et de taille)
 
@@ -295,7 +295,7 @@ trop tard pour imprimer d'autre model
 ### 9/12 : Impression/Soudure
 
 aujourd'hui on a pris rendez vous avec Théo qui nous a faut les préreglage sur Orcaslicer cette fois-ci l'impression n'avait pas d'erreur on a quand meme poncer un peut la piece pour etre sur que les tiges metalique fasse contacte
-![OrcaSlicer](img/37.jpg)
+![OrcaSlicer](img/37.png)
 ![Impression](img/38.jpeg)
 ![Final 1](img/39.jpeg)
 ![Final 2](img/40.jpeg)
