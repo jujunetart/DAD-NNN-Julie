@@ -229,7 +229,7 @@ J'ai fait quelques schémas des circuits pour me réapproprier leur fonctionneme
 Nous avons aussi repris le deuxième circuit pour le tester directement sur la machine à écrire.
 ![CircuitMachine à écrire](img/20.jpg)
 ![Circuit Machine à écrire 2](img/21.jpg)
-![Soudure](img/5.MOV)
+![Circuit Machine à écrire](img/5.MOV)
 
 Après ça, on est allés voir Stéphane, le chef de l'atelier de prototypage, qui nous a conseillés pour l'impression 3D. C'était la première fois qu'on faisait de l'impression 3D. Il nous a expliqué plusieurs choses
 
