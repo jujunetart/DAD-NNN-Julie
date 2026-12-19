@@ -306,7 +306,7 @@ Ensuite, on est passés à la soudure. Dabord, je me suis chargée de couper les
 ![Dénudé](img/41.jpeg)
 ![Soudure Machine](img/42.jpeg)
 ![Soudure Impression](img/43.jpeg)
-(vidéo)
+![Soudure](1.MOV)
 
 ### 11/12 : Installation
 
@@ -314,7 +314,9 @@ Ensuite, on est passés à la soudure. Dabord, je me suis chargée de couper les
 ![Installation](img/45.jpeg)
 ![Installation](img/46.jpeg)
 ![Installation](img/47.jpeg)
-(vidéo)
+![Close up](2.MOV)
+![Machine à écrire](3.MOV)
+![Site qui retranscrit](4.MOV)
 
 Pour la suite du projet, nous aimerions nous concentrer sur les informations que nous pourrions extraire à partir de ce que les gens écriraient.
 
