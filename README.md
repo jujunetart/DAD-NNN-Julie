@@ -214,8 +214,114 @@ deuxième créer un circuit ouvert ferme
 ![Matérielle](img/18.jpeg)
 
 
-Pour demain : 
+Après ça, je n'ai pas pu continuer mes tests sur des circuits à cause de mon rendez-vous tutorat, mais ces premiers tests ont pu me montrer les bases des connectique qu'on pourra ensuite réadapter en utilisant un Arduino, notamment pour le circuit ouvert/fermé, car ce principe sera repris avec le marteau de la machine à écrire qui, quand il s'abaissera, fermera le circuit et enverra un signal à l'Arduino. C'est comme ça que nous pensons notre circuit.
 
--> Ajout de la texture de fond pour complété l'animation
+### 2/12 : Oral/Nettoyage
 
+Nous sommes passés à l'oral pour présenter notre GitHub, ce qui nous a pris la moitié de la journée. Après ça, nous avons nettoyé la machine à écrire, car elle avait de la moisissure et d'autres saletés à certains endroits.
 
+### 4/12 : Schema/Prototypage
+
+J'ai fait quelques schémas des circuits pour me réapproprier leur fonctionnement et mieux les comprendre. Je me suis demandé si la pièce en 3D devrait être plus grande afin d'intégrer l'Arduino et de cacher au mieux le dispositif, mais je suis revenu sur mon idée, car la machine offre très peu de place à l'arrière et les câbles risquent d'être trop encombrants. Il faudra plus tard penser à un dispositif pour cacher l'Arduino à l'arrière et non pas en dessous, sûrement avec un coffrage.
+
+![Schema](img/19.jpg)
+
+Nous avons aussi repris le deuxième circuit pour le tester directement sur la machine à écrire.
+![CircuitMachine à écrire](img/20.jpeg)
+![Circuit Machine à écrire 2](img/21.jpeg)
+(vidéo)
+
+Après ça, on est allés voir Stéphane, le chef de l'atelier de prototypage, qui nous a conseillés pour l'impression 3D. C'était la première fois qu'on faisait de l'impression 3D. Il nous a expliqué plusieurs choses
+
+- Fichier au format `.STL`
+  
+- Filament PLA
+  
+- Imprimante : Elegoo Neptune 4 Pro
+  
+- Logiciel : OrcaSlicer
+  
+- Épaisseur de 3 à 4 mm
+  
+- Au niveau des aimants, prévoir 5 à 6 mm
+  
+- Pour insérer une pièce, prévoir 0,2 mm de marge supplémentaire
+  
+- Il est possible de mettre l'impression en pause pour insérer notre aimant et le coincer à l'intérieur de la pièce
+
+![Schema Stéphane](img/22.jpeg)
+![Schema Stéphane 2](img/23.jpeg)
+
+### 7/12 : Modélisation/Circuit final
+
+Sonia a commencé la modélisation sur Blender de la pièce qui sera placée sous la machine à écrire. Pendant ce temps, Robin m'a envoyé sa conversation avec Claude, dans laquelle se trouvait le schéma du circuit à suivre pour faire fonctionner plusieurs touches sur un seul pin. Le principe est de tout connecter à un GND, qui sera lui-même relié au pin A0. Chaque bouton aura une résistance différente, ce qui permettra de les différencier à la sortie. Ici, il s'agit d'une résistance de 120 Ω, suivie d'une autre de 470
+
+![Schema Résistance Claude ](img/24.jpeg)
+
+J'ai dû vérifier que les résistances que j'avais étaient bien des 120 Ω. Pour ça j'ai utilisé un site internet qui calcule la valeur en Ω en fonction des couleurs présentes sur la résistance. Pour être sûr du résultat, parce qu'il est parfois compliqué de différencier certaines couleurs, j'ai également utilisé un multimètre
+
+![Résistance calculateur](img/25.jpg)
+![Multimètre 1](img/26.jpeg)
+On peut voir qu'elle ne fait pas 120 mais environ 100 Ω
+![Multimètre 2](img/27.jpeg)
+
+![Croquis meusure](img/28.jpeg)
+![Croquis meusure 2](img/29.jpeg)
+Ici, avec Sonia, nous avons réfléchi à une déclinaison de la pièce 3D pour pouvoir la connecter au bouton Shift de la machine, ça pourrait être intéressant pour vraiment récupérer le signal de toutes les touches du clavier. La touche Maj fonctionne un peu différemment en gros il faut la maintenir bien enfoncée pour que les marteaux se lèvent et que les majuscules des lettres soient frappées sur le papier. Nous avons donc pensé qu'au bout de l'extension, il y aurait une soudure qui ferai contact. Tant que ce contact est maintenu, la fonction uppercase est activée.
+
+en fin de journée Robin nous a aidé pour les connectique :
+![Circuit Robin](img/30.jpeg)
+![Code Claude](img/31.jpg)
+(code généré par Claude)
+
+### 8/12 : (Erreur) Impression
+
+Sonia a proposé une première version du modèle 3D, sauf que le model avait des erreurs. J'ai donc décidé de reprendre à zéro et de faire une version de mon côté, en utilisant les mesures qu'elle avait prises. N'étant pas parfaitement à l'aise sur Blender, surtout pour prendre des précises, ça m'a pris énormément de temps. La forme présentait également quelques problèmes nous avait des faces à l'intérieur, ce qui nous a causé des problèmes de forme au de l'import dans le slicer.
+
+Par la suite on a aussi décidé de faire des encoches pour faciliter la mise en place du scotch de cuivre, qui sera directement en face des marteaux. Mais quand Sonia a pris les mesures, on s'est rendu compte que les tiges en métal n'étaient pas toutes à la même distance.
+
+Robin nous a conseillé de modéliser les encoches à partir d'une photo prise de face, avec une règle pour nous donner l'échelle.
+
+Cela paraissait être une très bonne idée pour nous faire gagner du temps, mais cela a finalement causé plus de problèmes. Nous avons calé le modèle par rapport à la photo, mais lors de l'impression, nous nous sommes rendu compte qu'aucune mesure n'était bonne. Nous avons perdu beaucoup de temps à attendre que l'impression se termine pour nous en rendre compte, puis à repartir sur une ancienne sauvegarde où les mesures étaient encore bonnes afin de refaire les encoches, etc.
+![Blender](img/32.jpg)
+![Blender](img/33.jpg)
+![Blender](img/34.jpg)
+![Blender](img/35.jpg)
+![Impression raté](img/36.jpeg)
+(problème de model 3D face à l'interieur et de taille)
+
+trop tard pour imprimer d'autre model
+
+### 9/12 : Impression/Soudure
+
+aujourd'hui on a pris rendez vous avec Théo qui nous a faut les préreglage sur Orcaslicer cette fois-ci l'impression n'avait pas d'erreur on a quand meme poncer un peut la piece pour etre sur que les tiges metalique fasse contacte
+![OrcaSlicer](img/37.jpg)
+![Impression](img/38.jpeg)
+![Final 1](img/39.jpeg)
+![Final 2](img/40.jpeg)
+
+On a découpé le scotch de cuivre à la bonne largeur pour la pièce 3D, afin d'éviter les faux contacts entre deux tiges de métal. Sur la machine à écrire, on a découpé du scotch isolant pour isoler les tiges conductrices, puis par-dessus placé notre scotch cuivre.
+
+Ensuite, on est passés à la soudure. Dabord, je me suis chargée de couper les câbles, de dénuder les deux extrémités, puis de les torsader. Sonia s'est ensuite occupée de mettre de l'étain sur les parties dénudées et de les souder la moitié des câbles à la machine et l'autre à la pièce imprimée en 3D. On a dû répéter cette opération 84 fois.
+![Dénudé](img/41.jpeg)
+![Soudure Machine](img/42.jpeg)
+![Soudure Impression](img/43.jpeg)
+(vidéo)
+
+### 11/12 : Installation
+
+![Croquis installation](img/44.jpg)
+![Installation](img/45.jpeg)
+![Installation](img/46.jpeg)
+![Installation](img/47.jpeg)
+(vidéo)
+
+Pour la suite du projet, nous aimerions nous concentrer sur les informations que nous pourrions extraire à partir de ce que les gens écriraient.
+
+On veut se pencher sur la création d'un manuel d'utilisation pour la machine à écrire, donner des indication sur ce que les gens pourraient écrire exemple ->
+
+> nom prénom en haut de page sauter une ligne et écrivez le plus de secret personnel vous pourrez repartir avec la feuille ceci restera entre la machine à écrire et vous
+
+(créer un jeu de confiance dans l'installation et dans le manuel) ça perttra de clarifié les information qu'on veut extraire
+
+Nous avons également le reste des touches à connecter et, enfin, un coffrage à réaliser pour cacher l'Arduino.
